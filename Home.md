@@ -1,3 +1,3 @@
-h1. Advanced usage
+# Advanced usage
 
-TODO: Add example of using a CTE
+* TODO: Add example of using a CTE
